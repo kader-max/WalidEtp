@@ -1,0 +1,7 @@
+  apiKey: "AIzaSyC37VA-dnAca8plCFU1ZvURs_wB2YDYaok",
+  authDomain: "walid-etp.firebaseapp.com",
+  databaseURL: "https://walid-etp-default-rtdb.firebaseio.com",
+  projectId: "walid-etp",
+  storageBucket: "walid-etp.firebasestorage.app",
+  messagingSenderId: "198466471123",
+  appId: "1:198466471123:web:0a9abff8294aff683f8026"
